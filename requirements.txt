@@ -1,0 +1,25 @@
+# FuelCast - Regional Gas Price Forecasting
+# Python 3.9+
+
+# Data & DB
+pandas>=2.0.0
+numpy>=1.24.0
+psycopg2-binary>=2.9.0
+sqlalchemy>=2.0.0
+sqlalchemy>=2.0.0
+python-dotenv>=1.0.0
+
+# ML & Time Series
+scikit-learn>=1.3.0
+statsmodels>=0.14.0
+xgboost>=2.0.0
+
+# Visualization
+matplotlib>=3.7.0
+plotly>=5.18.0
+
+# App
+streamlit>=1.28.0
+
+# Optional: EIA API for real data
+requests>=2.31.0

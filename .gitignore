@@ -1,0 +1,16 @@
+# Env and IDE
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+*.egg-info/
+
+# Data and models (optional: track or ignore)
+data/*.csv
+models/*.pkl
+
+# OS
+.DS_Store
